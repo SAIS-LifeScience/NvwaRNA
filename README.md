@@ -1,6 +1,6 @@
 # Nüwa.RNA: An RNA Foundation Model for Unified Representation with Deep Structure Infusion
 
-**Official PyTorch implementation of Nüwa.RNA (NeurIPS 2026).** [[Paper]](https://neurips.cc/virtual/2026/poster/155495) [[NvwaRNA-650M]](https://huggingface.co/hunterkun/NvwaRNA-650M) [[NvwaRNA-1.6B (Gated)]](https://huggingface.co/hunterkun/NvwaRNA-1.6B)
+**Official PyTorch implementation of Nüwa.RNA (NeurIPS 2026).** [[Paper]](https://neurips.cc/virtual/2026/poster/155495)
 
 <p align="center">
   <img src="assets/nuwa_framework.png" alt="Nüwa.RNA framework" width="100%">
@@ -13,7 +13,7 @@
 | Model | Params | Layers | Hidden | Heads | FFN | Access | License | Checkpoint |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **Nüwa.RNA-650M** | ~650M | 33 | 1,280 | 20 | 5,120 | Open | Apache-2.0 | [Hugging Face](https://huggingface.co/hunterkun/NvwaRNA-650M) |
-| **Nüwa.RNA-1.6B** | ~1.6B | 32 | 2,048 | 32 | 8,192 | Request Access | CC-BY-NC-4.0 | [Hugging Face (Gated)](https://huggingface.co/hunterkun/NvwaRNA-1.6B) |
+| **Nüwa.RNA-1.6B** | ~1.6B | 32 | 2,048 | 32 | 8,192 | Request Access | CC-BY-NC-4.0 | [Hugging Face](https://huggingface.co/hunterkun/NvwaRNA-1.6B) |
 
 > **Note:** Main benchmark tables in the paper evaluate **Nüwa.RNA-1.6B** (available via Hugging Face access request for academic/non-commercial research), while ablation studies use **Nüwa.RNA-650M** (openly downloadable under Apache-2.0).
 
@@ -26,12 +26,6 @@ pip install -r requirements.txt
 ```
 
 Install PyTorch matching your CUDA version. For fast unpadded GPU inference, installing `flash-attn>=2.5.7` is recommended; without `flash-attn` (or on CPU), the model automatically falls back to PyTorch SDPA.
-
-If you are loading the gated **Nüwa.RNA-1.6B** checkpoint after approval, authenticate first with:
-
-```bash
-hf auth login
-```
 
 ## Repository Structure
 
@@ -167,4 +161,4 @@ If you find Nüwa.RNA or this code useful in your research, please consider citi
 
 ## License
 
-The code in this repository and the **Nüwa.RNA-650M** checkpoint are released under the [Apache License 2.0](LICENSE). The gated **Nüwa.RNA-1.6B** checkpoint is released under [CC-BY-NC-4.0](https://creativecommons.org/licenses/by-nc/4.0/) for academic and non-commercial research.
+The code in this repository and the **Nüwa.RNA-650M** checkpoint are released under the [Apache License 2.0](LICENSE). The **Nüwa.RNA-1.6B** checkpoint is released under [CC-BY-NC-4.0](https://creativecommons.org/licenses/by-nc/4.0/) for academic and non-commercial research.
