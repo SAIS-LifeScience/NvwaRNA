@@ -1,5 +1,7 @@
 # Nüwa.RNA: An RNA Foundation Model for Unified Representation with Deep Structure Infusion
 
+English | [中文](README_zh.md)
+
 **Official PyTorch implementation of Nüwa.RNA (NeurIPS 2026).** [[Paper]](https://neurips.cc/virtual/2026/poster/155495)
 
 <p align="center">
